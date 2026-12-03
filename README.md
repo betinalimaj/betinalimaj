@@ -15,11 +15,9 @@
 
 Sou Betina Lima, estudante de Ciência da Computação na UNESC, atualmente na 6ª fase.
 
-Atuo como desenvolvedora backend na Procer, em conjunto com a Unesc Labs, trabalhando principalmente com Node.js, TypeScript e PostgreSQL.
+Tenho interesse em desenvolvimento front-end, especialmente na criação de interfaces, design e experiência do usuário (UI/UX). Também tenho interesse em explorar a área de Cibersegurança, buscando ampliar meus conhecimentos e descobrir novas possibilidades dentro da tecnologia.
 
-Tenho interesse em desenvolvimento Full Stack e busco ampliar meus conhecimentos em tecnologias front-end e back-end, participando da construção de aplicações completas, APIs e soluções que resolvam problemas reais.
-
-Estou sempre aprendendo, explorando novas tecnologias e buscando evoluir como desenvolvedora.
+Estou sempre em busca de aprender novas ferramentas, desenvolver minhas habilidades e transformar ideias em soluções criativas e funcionais.
 
 </td>
 <td width="40%" align="center" valign="middle">
@@ -34,24 +32,8 @@ Estou sempre aprendendo, explorando novas tecnologias e buscando evoluir como de
 
 ## Skills & Technologies
 
-### Front-end
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,js,angular,tailwind" />
-</p>
-
-### Back-end
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,ts,express,fastapi,python,java" />
-</p>
-
-### Databases & Tools
-<p>
-<img src="https://skillicons.dev/icons?i=postgres,mysql,git,github,docker,vscode" />
-</p>
-
-### Other Languages
-<p>
-<img src="https://skillicons.dev/icons?i=c,cpp" />
+<img src="https://skillicons.dev/icons?i=html,css,js,angular,tailwind,nodejs,ts,express,fastapi,python,postgres,mysql,git,github,docker,vscode" />
 </p>
 
 ---
@@ -65,7 +47,7 @@ Estou sempre aprendendo, explorando novas tecnologias e buscando evoluir como de
 </td>
 <td>
 
-**Backend Developer — Procer / Unesc Labs**
+**Full Stack Developer — Procer / Unesc Labs**
 
 Desenvolvimento e manutenção de APIs utilizando Node.js e TypeScript, integração com PostgreSQL, implementação de funcionalidades e melhorias em aplicações.
 
@@ -78,7 +60,7 @@ Desenvolvimento e manutenção de APIs utilizando Node.js e TypeScript, integra�
 </td>
 <td>
 
-**Software Development — Mohawk**
+**Full Stack Developer — Mohawk / Unesc Labs**
 
 Desenvolvimento de soluções utilizando Python, FastAPI e integração com Azure AI Foundry, explorando aplicações com inteligência artificial.
 
