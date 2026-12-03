@@ -2,7 +2,7 @@
 <h1 align="center">Hi there! I'm Betina Lima ♡</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=20&duration=3000&pause=1000&color=EFA6C8&center=true&vCenter=true&width=500&lines=Computer+Science+Student;Backend+Developer;Future+Full+Stack+Developer" />
+  <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=20&duration=3000&pause=1000&color=EFA6C8&center=true&vCenter=true&width=500&lines=Computer+Science+Student;Backend+Developer:Frontend+Developer;Full+Stack+Developer" />
 </p>
 
 ---
