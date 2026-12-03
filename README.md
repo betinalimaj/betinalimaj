@@ -66,13 +66,11 @@ Desenvolvimento de soluções utilizando Python, FastAPI e integração com Azur
 <h2> Find Me</h2>
 
 <p align="center">
-  <a href="SEU_LINK_PORTFOLIO">
-    <img src="https://img.shields.io/badge/Portfolio-F28DBB?style=for-the-badge&logo=googlechrome&logoColor=white" />
-  </a>
-  <a href="SEU_LINK_LINKEDIN">
+
+  <a href="https://www.linkedin.com/in/betinalimaj/">
     <img src="https://img.shields.io/badge/LinkedIn-F28DBB?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="SEU_LINK_INSTAGRAM">
+  <a href="https://www.instagram.com/betiinalimaj/">
     <img src="https://img.shields.io/badge/Instagram-F28DBB?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
   <a href="mailto:SEU_EMAIL">
