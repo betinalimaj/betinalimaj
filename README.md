@@ -1,130 +1,69 @@
 
-<h1 align="center">
-  Hi there! I'm <span>Betina Lima</span> ♡
-</h1>
+<h1 align="center">Hi there! I'm Betina Lima ♡</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Courier+Prime&size=20&duration=3000&pause=1000&color=F28DBB&center=true&vCenter=true&width=500&lines=Computer+Science+Student;Front-end+%26+UI%2FUX+Enthusiast;Cybersecurity+Enthusiast" />
+  <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=20&duration=3000&pause=1000&color=EFA6C8&center=true&vCenter=true&width=500&lines=Computer+Science+Student;Full+Stack+Developer" />
 </p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=F28DBB&height=2&section=header" width="90%" />
-</p>
-
-<h2> ♡ About Me</h2>
+---
 
 <table>
 <tr>
-<td width="62%" valign="middle">
+<td width="60%" valign="top">
+
+<h2>About Me</h2>
 
 <p>
-Sou Betina Lima, estudante de Ciência da Computação na UNESC, atualmente na 6ª fase.
+Me chamo Betina Lima, atualmente sou estudante de Ciência da Computação na UNESC - 6ª fase.
 </p>
 
 <p>
-Tenho interesse em desenvolvimento front-end, especialmente na criação de interfaces, design e experiência do usuário (UI/UX). Também tenho interesse em explorar a área de Cibersegurança, buscando ampliar meus conhecimentos e descobrir novas possibilidades dentro da tecnologia.
-</p>
-
-<p>
-Estou sempre em busca de aprender novas ferramentas, desenvolver minhas habilidades e transformar ideias em soluções criativas e funcionais.
+Tenho interesse em desenvolvimento de software, especialmente na criação de sistemas intuitivos, funcionais e que proporcionem uma boa experiência ao usuário. Gosto da área de UX e de pensar em como unir tecnologia, design e usabilidade para desenvolver soluções que atendam às necessidades reais das pessoas. Busco ampliar meus conhecimentos em desenvolvimento Full Stack, explorando tanto o front-end quanto o back-end.
 </p>
 
 </td>
+<td width="40%" align="center" valign="middle">
 
-<td width="38%" align="center" valign="middle">
-
-<img src="./assets/gatinho-rosa.gif" width="250" alt="Gatinho rosa pixel art"/>
+<img src="./gatinho-rosa.gif" width="250px" alt="Gatinho rosa animado"/>
 
 </td>
 </tr>
 </table>
 
-<br/>
+---
+
+<h2>Skills & Technologies</h2>
+
+<img src="https://skillicons.dev/icons?i=html,css,js,angular,tailwind,nodejs,ts,express,python,fastapi,java,postgres,mysql,git,github,docker" />
+
+---
+
+<h2>Experience</h2>
 
 <table>
 <tr>
-<td align="center" width="33%">
-<h3>♡</h3>
-<strong>Ciência da Computação</strong>
-<br/>
-<sub>UNESC - 6ª fase</sub>
-</td>
-
-<td align="center" width="33%">
-<h3>♡</h3>
-<strong>Front-end & Design</strong>
-<br/>
-<sub>Interfaces e UI/UX</sub>
-</td>
-
-<td align="center" width="33%">
-<h3>♡</h3>
-<strong>Cibersegurança</strong>
-<br/>
-<sub>Área de interesse</sub>
-</td>
-</tr>
-</table>
-
-<br/>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=F28DBB&height=2" width="90%" />
-</p>
-
-<h2> ♡ Skills & Technologies</h2>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,angular,tailwind,nodejs,ts,express,python,fastapi,postgres,mysql,git,github,docker,vscode" />
-</p>
-
-<br/>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=F28DBB&height=2" width="90%" />
-</p>
-
-<h2> ♡ Experience</h2>
-
-<table>
-<tr>
-<td width="12%" align="center">
-<strong>2026</strong>
-</td>
+<td width="15%" align="center"><strong>2026</strong></td>
 <td>
-
-<strong>Full Stack Developer — Procer / Unesc Labs</strong>
-
+<strong>Backend Developer — Procer / Unesc Labs</strong>
 <p>
 Desenvolvimento e manutenção de APIs utilizando Node.js e TypeScript, integração com PostgreSQL, implementação de funcionalidades e melhorias em aplicações.
 </p>
-
 </td>
 </tr>
-
 <tr>
-<td width="12%" align="center">
-<strong>2026</strong>
-</td>
+<td width="15%" align="center"><strong>2026</strong></td>
 <td>
-
-<strong>Full Stack Developer — Mohawk / Unesc Labs</strong>
-
+<strong>Software Development — Mohawk</strong>
 <p>
 Desenvolvimento de soluções utilizando Python, FastAPI e integração com Azure AI Foundry, explorando aplicações com inteligência artificial.
 </p>
-
 </td>
 </tr>
 </table>
 
-<br/>
+---
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=F28DBB&height=2" width="90%" />
-</p>
-
-<h2> ♡ Find Me</h2>
+<h2> Find Me</h2>
 
 <p align="center">
   <a href="SEU_LINK_PORTFOLIO">
