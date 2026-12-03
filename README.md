@@ -81,9 +81,5 @@ Desenvolvimento de soluções utilizando Python, FastAPI e integração com Azur
 <br/>
 
 <p align="center">
-  <img src="./gatinho-rosa.gif" width="100" alt="Pink pixel cat"/>
-</p>
-
-<p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=F28DBB&height=120&section=footer" width="100%"/>
 </p>
